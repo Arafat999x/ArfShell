@@ -1,0 +1,17 @@
+{
+  "showDesktopWidget": true,
+  "showClockWidget": true,
+  "showNotesWidget": true,
+  "mediaPopupPinned": false,
+  "mediaPopupAutoShow": true,
+  "barEdge": "top",
+  "barOpacityPreset": "frosted",
+  "fullscreenAutoHide": true,
+  "lastGoodMonitorModes": {
+    "HDMI-A-1": {
+      "mode": "1920x1080@60.00",
+      "position": "auto",
+      "scale": 1
+    }
+  }
+}
