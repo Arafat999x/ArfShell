@@ -59,12 +59,18 @@ OPT_PKGS=(
     networkmanager
     bluez
     bluez-utils
+
+    # Fonts
+    ttf-meslo-nerd
+    ttf-fantasque-nerd
+    ttf-jetbrains-mono-nerd
 )
 
-# AUR packages 
+# AUR packages
 AUR_PKGS=(
     awww-git
     unimatrix-git
+    skwd-wall-v2
 )
 
 install_deps() {
@@ -90,7 +96,7 @@ install_deps() {
         echo "Warning: pacman reported an error on one or more packages; continuing..."
     fi
 
-    # Fallback to paru or yay for AUR packages (e.g. awww-daemon, unimatrix)
+    # Fallback to paru or yay for AUR packages (e.g. awww-daemon, unimatrix, skwd-wall-v2)
     if command -v paru >/dev/null 2>&1; then
         echo "==> Installing AUR packages with paru..."
         paru -S --needed --noconfirm "${AUR_PKGS[@]}" || echo "Warning: paru finished with warnings; continuing..."
